@@ -6,7 +6,7 @@ author_profile: true
 archive_class: publications
 ---
 
-<p class="publications__intro">Journal and conference papers, listed by publication year. See also <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+<p class="publications__intro">Journal articles, conference papers, and preprints. See also <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
 
 {% include base_path %}
 
